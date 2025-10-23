@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: Rabbit-Test
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: rmuser
+    password: rmpassword
+    queue-name: queue-log
+    exchange-name: exchange-log
+    routing-key: key-log
